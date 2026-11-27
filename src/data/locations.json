@@ -648,5 +648,15 @@
     "lat": 53.3498,
     "lng": -6.2603,
     "title": "Dublin, Ireland"
+  },
+  {
+    "lat": 35.6762,
+    "lng": 139.6503,
+    "title": "Tokyo, Japan"
+  },
+  {
+    "lat": -8.4095,
+    "lng": 115.1889,
+    "title": "Bali, Indonesia"
   }
 ]
